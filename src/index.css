@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Smooth scrolling for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --animate-shimmer: shimmer 2s linear infinite;
+
+  @keyframes shimmer {
+    from {
+      transform: translateX(-100%) skewX(12deg);
+    }
+
+    to {
+      transform: translateX(200%) skewX(12deg);
+    }
+  }
+
+}
